@@ -1,0 +1,8 @@
+#! /nix/store/00zrahbb32nzawrmv9sjxn36h7qk9vrs-bash-5.2p37/bin/bash -e
+PATH=${PATH:+':'$PATH':'}
+PATH=${PATH/':''/nix/store/ywhphmaa2b0bk5ry02fm60ixk1iyb61d-openjdk-17.0.15+6/bin'':'/':'}
+PATH='/nix/store/ywhphmaa2b0bk5ry02fm60ixk1iyb61d-openjdk-17.0.15+6/bin'$PATH
+PATH=${PATH#':'}
+PATH=${PATH%':'}
+export PATH
+exec -a "$0" "/nix/store/6lwhi7rq3bma0w3pd5nw88jyrgicaid5-androidsdk/libexec/android-sdk/cmdline-tools/19.0/bin/.sdkmanager-wrapped_"  --sdk_root=/nix/store/6lwhi7rq3bma0w3pd5nw88jyrgicaid5-androidsdk/libexec/android-sdk "$@" 
